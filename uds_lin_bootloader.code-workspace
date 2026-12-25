@@ -1,0 +1,15 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.associations": {
+            "uds.h": "c",
+            "uds_config.h": "c",
+            "lin_tp.h": "c",
+            "lin_core.h": "c"
+        }
+    }
+}

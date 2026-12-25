@@ -1,0 +1,12 @@
+# Build outputs
+build/
+build_mac/
+
+# Tool caches
+.cache/
+
+# OS
+.DS_Store
+
+# Local debugger settings
+*.user
